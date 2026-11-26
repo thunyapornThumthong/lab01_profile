@@ -15,10 +15,21 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Hello!'),
+        title: const Text('Lab L1 · 67116004'),
       ),
       body: const Center(
-        child: Text('Hello!'),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.person, size: 96),
+            SizedBox(height: 16),
+            Text(
+              'Thunyaporn Thumthong',
+              style: TextStyle(fontSize: 20),
+            ),
+            Text('67116004'),
+          ],
+        ),
       ),
     );
   }
